@@ -70,4 +70,4 @@ def precompute_freqs_cis(dim:int,end:int,theta:float=10000.0):
     #torch.arange(0,dim,2)[:(dim//2)].float()生成了一个从0开始，步长为2的序列，长度为dim的一半
     #然后每个元素除以dim，再取theta的倒数，得到频率
     freqs=1.0/(theta**(torch.arange(0,dim,2)[:(dim//2)].float()/dim))
-    #
+    #生成一个从0到end的序列，长度为end
